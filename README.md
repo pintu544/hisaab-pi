@@ -1,5 +1,7 @@
 # Hisaab
 
+**Live demo:** https://hisaab-pi-five.vercel.app
+
 A mobile-first shared expense and shop credit ledger, built as a Pi Browser ready demo. Groups, expenses, settlement suggestions, and udhaar entries are stored in this browser only. The included example records are fictional and labelled **Synthetic demo data** in the app.
 
 ## Local development
